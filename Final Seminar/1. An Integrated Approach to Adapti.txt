@@ -1,0 +1,36 @@
+Transformer-Based Neural Machine Translation for Low-Resource Languages: A Systematic Literature Review
+
+
+1. An Integrated Approach to Adapting Open‑Source AI Modelsfor Machine Translation of Low‑Resource Turkic Languages
+
+2. Emotion-Semantic-Aware Neural Machine Translation Between Indo-Aryan and Dravidian Languages via Transfer Learning
+
+3. Enhancing Post-Editing of Kazakh Translations Using Fine-Tuned Large Language Models
+
+4. Large language model based machine translation for universal multilingual understanding and translation quality enhancement
+
+5.LoRA-Fine Tuned LLaMA-3 for Low-Resource Multilingual Machine Translation
+
+6. Low-Resource Neural Machine Translation Improvement Using Source-Side Monolingual Data
+
+7. Neural Machine Translation for Low-Resource Languages: Experiments on Makassar
+
+8. Toward Low-Resource Languages Machine Translation: A Language-Specific Fine-Tuning With LoRA for Specialized Large Language Models
+
+9. Transformer-Based Re-RankingModel for Enhancing Contextual and Syntactic Translation in Low-ResourceNeuralMachine
+
+9. Fine-Tuning Transformer Models for Low-Resource Indian Languages
+
+10. Dynamic Aggregation and Augmentation for Low-Resourc eMachine Translation Using Federated Fine-Tuning of Pretrained Transformer Models
+
+11. Fine- Tuning Self- Supervised Multilingual Sequence- To- Sequence Models f or Extremely Low-Resource NMT
+
+12.Transformer-based Machine Translation for Lowresourced Languages embedded with Language Identification
+
+13. Based on Gated Dynamic Encoding Optimization, the LGE-Transformer Method for Low-Resource Neural Machine Translation
+
+14. Overview of Research on Low-Resource Language Machine Translation Based on Artificial Intelligence 
+
+15. Information_Dropping_Data_Augmentation_for_Machine_Translation_Quality_Estimation
+
+16. Low-Resource Neural Machine Translation Improvement Using Source-Side Monolingual Data
